@@ -37,7 +37,6 @@ body {
     width: 70vw;
     text-align: center;
     font-size: 16px;
-    position: relative;
     animation: rest 1s cubic-bezier(0.8, 0, 0.8, 0.8);
 }
 
@@ -157,15 +156,6 @@ a:link, a:visited, a:hover, a:active {
     #fast::-webkit-scrollbar {
         display: none;
     }
-
-    .font-select {
-        position: relative;
-        top: auto;
-        right: auto;
-        display: block;
-        margin: 0 auto 1rem auto;
-        width: fit-content;
-    }
 }
 
 #upa {
@@ -241,32 +231,12 @@ mjx-container.MathJax {
 .post-tags { display: flex; gap: 0.4rem; flex-wrap: wrap; align-self: flex-end;}
 .tag-pill { background: #334042; color: #888888; border: 1px solid #556; padding: 0.1rem 0.5rem; border-radius: 999px; font-size: 11px; }
 
-.font-select {
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    background: #334042;
-    color: #aaaaaa;
-    border: 1px solid #556;
-    border-radius: 999px;
-    padding: 0.25rem 0.6rem;
-    cursor: pointer;
-    font: inherit;
-    font-size: 13px;
-}
-
-.font-select option {
-    background: #283032;
-    color: #aaaaaa;
-}
-
-
 #blog.font-atkinson,
 #blog.font-atkinson a,
 #blog.font-atkinson strong,
 #blog.font-atkinson em {
     font-family: 'Atkinson Hyperlegible Next', monospace, consolas;
-    font-size: 18px;
+    font-size: 16px;
 }
 
 #blog.font-atkinson strong {
@@ -283,4 +253,24 @@ mjx-container.MathJax {
 #blog.font-monospace em {
     font-family: monospace, consolas;
     font-size: 14px;
+}
+
+.font-select {
+    display: block;
+    margin: 1rem 0 1rem auto;
+    width: 90%;
+    max-width: 320px;
+    padding: 0.5rem;
+    border: 1px solid #556;
+    border-radius: 999px;
+    background: #334042;
+    color: #aaaaaa;
+    cursor: pointer;
+    font: inherit;
+    font-size: 13px;
+}
+
+.font-select option {
+    background: #283032;
+    color: #aaaaaa;
 }
