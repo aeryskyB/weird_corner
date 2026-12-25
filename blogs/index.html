@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="Cache-Control" content="max-age=3600, public">
     <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
     <title>Blogs</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
@@ -14,14 +17,20 @@
     <div id="content">
         <h1>A corner for my thoughts</h1>
         <a href="../">root</a> > .
+        <select id="font-select" class="font-select">
+            <option value="opendyslexic">OpenDyslexic</option>
+            <option value="atkinson">Atkinson Hyperlegible Next</option>
+            <option value="monospace">Monospace</option>
+        </select>
         <hr><br>
         <div id="dump">
-            <div id="blog">
-                <div id="tag-filters"></div>
-                <strong style="font-size: 0.8em;">[^] Blogs will be written in <a href="https://opendyslexic.org/" rel="noopener">OpenDyslexic</a> font.</strong>
-                <br><br>
-                <div id="blog-list"></div>
-            </div>
+                <div id="blog">
+                    <div id="tag-filters"></div>
+                    <strong style="font-size: 0.8em;">[^ Dec 25, '26] New font selector for blogs!</strong><br>
+                    <strong style="font-size: 0.8em;">[^ Jan 18, '25] Blogs will be written in <a href="https://opendyslexic.org/" rel="noopener">OpenDyslexic</a> font.</strong>
+                    <br><br>
+                    <div id="blog-list"></div>
+                </div>
         </div>
         <hr><br>
         ~ <a href="https://github.com/aeryskyb" rel="noopener">github</a> ~ <a href="https://x.com/Aery___1" rel="noopener">x</a> ~
@@ -29,4 +38,5 @@
     <img id="upa" src="../upa.png" alt="Upa">
 </body>
 <script src="./script.js"></script>
+<script src="./fonts.js"></script>
 </html>
